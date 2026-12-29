@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ShoppingKasra.AppHost/ShoppingKasra.AppHost.csproj" />
+  <Project Path="ShoppingKasra.ServiceDefaults/ShoppingKasra.ServiceDefaults.csproj" />
+  <Project Path="ShoppingKasra/ShoppingKasraAPI.csproj" />
+</Solution>
