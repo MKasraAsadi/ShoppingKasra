@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/docs/">
+    <File Path="DomainSpecification.txt" />
+  </Folder>
   <Project Path="ShoppingKasra.AppHost/ShoppingKasra.AppHost.csproj" />
   <Project Path="ShoppingKasra.ServiceDefaults/ShoppingKasra.ServiceDefaults.csproj" />
   <Project Path="ShoppingKasra/ShoppingKasraAPI.csproj" />

@@ -1,4 +1,6 @@
 using Asp.Versioning;
+using ShoppingKasraAPI.Interfaces;
+using ShoppingKasraAPI.Services;
 
 var builder = WebApplication.CreateBuilder(args);
 
@@ -43,6 +45,9 @@ builder.Services.AddCors(options =>
                           policy.AllowAnyOrigin().AllowAnyHeader().AllowAnyMethod();
                       });
 });
+#endregion
+#region IoC Contaner
+builder.Services.AddScoped<IProductService, ProductRepository>();
 #endregion
 var app = builder.Build();
 

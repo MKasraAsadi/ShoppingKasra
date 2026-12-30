@@ -1,0 +1,10 @@
+2026-12-30 10:47 AM 
+Changes -> 
+	Added Interface & Repo For Product
+	Added CatalugeDbContext For connect to db
+	Inistall EF Core Package 
+		-Microsoft.EntityFrameworkCore
+		-Microsoft.EntityFrameworkCore.SqlServer
+		-Microsoft.EntityFrameworkCore.Tools => For Migration 
+		-Microsoft.EntityFrameworkCore.Design
+	insert Method(Get Product) to interface & implimant in Repo
